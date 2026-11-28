@@ -15,15 +15,15 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="My Publications">
 <meta property="og:description" content="Welcome to my academic site.">
-<meta property="og:url" content="https://damaru2.github.io/publications/">
+<meta property="og:url" content="https://martinez-rubio.com/publications/">
 <meta property="og:site_name" content="David Martínez-Rubio">
 
 
 
 
 
-<link rel="canonical" href="https://damaru2.github.io/publications/">
-<link href="https://damaru2.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="David Martínez-Rubio Feed">
+<link rel="canonical" href="https://martinez-rubio.com/publications/">
+<link href="https://martinez-rubio.com/feed.xml" type="application/atom+xml" rel="alternate" title="David Martínez-Rubio Feed">
 
 
 <!-- http://t.co/dKP3o1e -->
@@ -129,12 +129,20 @@ html { scroll-behavior: smooth; }
      "HTML-CSS": { linebreaks: { automatic: true } },
       Macros: {
         link: ["\\href{#1}{\\class{math-with-href}{#2}}", 2],
+        same: ['#2', 2],
+        ignore: ['', 2],
         R: "{ \\mathbb{R} }",
         argmin: "{\\arg\\,\\min}",
+        xk: ["\\link{##def_coupling_variable}{\\color{black}x^{(#1)}}", 1, 'k'], // Default value k. Use with \xk[k-1]
+        yk: ["{y^{(#1)}}", 1, 'k'],
         X: ["\\mathcal{X}"],
+        ykhat: ["{\\hat{y}^{(#1)}}", 1, 'k'],
+        zk: ["{z^{(#1)}}", 1, 'k'],
+        indicator: ["𝟙"], // TODO substitute this for something supported in mathjax
         norm: ["{ \\|#1\\| }", 1],
         innp: ["{\\langle#1\\rangle}", 1],
         innpl: ["{\\left\\langle#1\\right\\rangle}", 1],
+        xast: "{x^\\ast}",
         //defi: "{\\stackrel{\\mathrm{\\scriptscriptstyle def}}{=}}",
         defi: "{\\triangleq}",
         circledron: ["\\stackrel{\\class{circled-content-r}{\\enclose{circle}[mathcolor=black]{1}}}{#1}", 1],
@@ -355,7 +363,7 @@ D. Martínez-Rubio, Cristóbal Guzmán (2026)
 <div id="bib_martinezrubio2026stable" class="bibtex noshow">
 <pre id="pre_martinezrubio2026stable" class="language-bibtex">
 @article{martinezrubio2026stable,
-  title={The First-Order Oracle Complexity of Lipschitz Convex Optimization in Nondual Settings},
+  title={Stable Movement for Nondual Lipschitz Convex Optimization: Efficiency and Nearly Optimal Oracle Rates},
   author={
 Mart{\'\i}nez-Rubio, David and Guzm{\'\a}n, Crist{\'\o}bal}.
   journal={arXiv preprint arXiv:2609.20701},
@@ -488,10 +496,10 @@ D. Martínez-Rubio
 <b>Linear Convergence of the Frank-Wolfe Algorithm over Product Polytopes</b><br />
 G. Iommazzo, D. Martínez-Rubio, P. Criado, E. Wirth, S. Pokutta
 <br />
-<b>AISTATS 2026</b>, <i>28th International Conference on Artificial Intelligence and Statistics</i> 
+<b>AISTATS 2026</b>, <i>29th International Conference on Artificial Intelligence and Statistics</i> 
 <br />
 <a href="https://arxiv.org/pdf/2505.11259.pdf" target="_blank">[PDF]</a> 
-<a href="javascript:toggleBibtex('iommazzo2025linear')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_johnson2025optimal').textContent, this)" class="noshow flat-button" id="copy_button_iommazzo2025linear">📋 copy</button>
+<a href="javascript:toggleBibtex('iommazzo2025linear')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_iommazzo2025linear').textContent, this)" class="noshow flat-button" id="copy_button_iommazzo2025linear">📋 copy</button>
 </p>
 <div id="bib_iommazzo2025linear" class="bibtex noshow">
 <pre id="pre_iommazzo2025linear" class="language-bibtex">
@@ -595,7 +603,7 @@ Emmeran Johnson, D. Martínez-Rubio, Ciara Pike-Burke, Patrick Rebeschini
 <b>NeurIPS 2025</b>, <i>38th Advances in Neural Information Processing Systems</i>
 <br />
 <a href="https://arxiv.org/pdf/2506.19752.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Necessity_Adaptive_Regularization.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Necessity_Adaptive_Regularization.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('johnson2025optimal')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_johnson2025optimal').textContent, this)" class="noshow flat-button" id="copy_button_johnson2025optimal">📋 copy</button>
 </p>
 <div id="bib_johnson2025optimal" class="bibtex noshow">
@@ -634,10 +642,10 @@ Emmeran Johnson, D. Martínez-Rubio, Ciara Pike-Burke, Patrick Rebeschini
 </b><br />
 J.P. Contreras★, C. Guzmán★, D. Martínez-Rubio★
 <br />
-<b>COLT 2025</b>, <i>36th Annual Conference on Learning Theory</i>
+<b>COLT 2025</b>, <i>38th Annual Conference on Learning Theory</i>
 <br />
 <a href="https://arxiv.org/pdf/2411.08987.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Non_Euclidean_High_Order_Smooth_Convex_Optimization.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Non_Euclidean_High_Order_Smooth_Convex_Optimization.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('contreras2024noneuclidean')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_contreras2024noneuclidean').textContent, this)" class="noshow flat-button" id="copy_button_contreras2024noneuclidean">📋 copy</button>
 </p>
 <div id="bib_contreras2024noneuclidean" class="bibtex noshow">
@@ -672,7 +680,7 @@ C. Roux★, D. Martínez-Rubio★, S. Pokutta
 <b>ICML 2025</b>, <i>42nd International Conference on Machine Learning</i> 
 <br />
 <a href="https://arxiv.org/pdf/2501.18381.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Implicit_OL_Riemannian.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Implicit_OL_Riemannian.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('roux2025implicit')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_roux2025implicit').textContent, this)" class="noshow flat-button" id="copy_button_roux2025implicit">📋 copy</button>
 </p>
 <div id="bib_roux2025implicit" class="bibtex noshow">
@@ -821,7 +829,7 @@ D. Martínez-Rubio★, C. Roux★, S. Pokutta
 <b>ICML 2024</b>, <i>41th International Conference on Machine Learning</i> 
 <br />
 <a href="https://arxiv.org/pdf/2403.10429.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/bounding_geom_penalties_in_Riemannian_optimization.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/bounding_geom_penalties_in_Riemannian_optimization.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('martinezrubio2023convergence')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_martinezrubio2023convergence').textContent, this)" class="noshow flat-button" id="copy_button_martinezrubio2023convergence">📋 copy</button>
 </p>
 <div id="bib_martinezrubio2023convergence" class="bibtex noshow">
@@ -852,7 +860,7 @@ D. Martínez-Rubio★, E. Wirth★, and S. Pokutta
 <b>COLT 2023</b>, <i>36th Annual Conference on Learning Theory</i>
 <br />
 <a href="https://arxiv.org/pdf/2303.12875.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/PageRank_presentation.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/PageRank_presentation.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('Martinez-Rubio2023sparsepagerank')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_Martinez-Rubio2023sparsepagerank').textContent, this)" class="noshow flat-button" id="copy_button_Martinez-Rubio2023sparsepagerank">📋 copy</button>
 </p>
 <div id="bib_Martinez-Rubio2023sparsepagerank" class="bibtex noshow">
@@ -885,7 +893,7 @@ D. Martínez-Rubio, and S. Pokutta
 <b>COLT 2023</b>, <i>36th Annual Conference on Learning Theory</i>
 <br />
 <a href="https://arxiv.org/pdf/2211.14645.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Riemannian_Accelerated_Optimization.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Riemannian_Accelerated_Optimization.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('Martinez-Rubio2022')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_Martinez-Rubio2022').textContent, this)" class="noshow flat-button" id="copy_button_Martinez-Rubio2022">📋 copy</button>
 </p>
 <div id="bib_Martinez-Rubio2022" class="bibtex noshow">
@@ -918,7 +926,7 @@ F. Criado★, D. Martínez-Rubio★, S. Pokutta
 <b>NeurIPS 2022</b>, <i>35th Advances in Neural Information Processing Systems</i> 
 <br />
 <a href="https://arxiv.org/pdf/2109.03678.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Packing_Proportional_Fairness_and_its_Dual.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Packing_Proportional_Fairness_and_its_Dual.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('Criado2021')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_Criado2021').textContent, this)" class="noshow flat-button" id="copy_button_Criado2021">📋 copy</button>
 </p>
 <div id="bib_Criado2021" class="bibtex noshow">
@@ -951,7 +959,7 @@ D. Martínez-Rubio<br />
 <b>ALT 2022</b>, <i>33rd International Conference on Algorithmic Learning Theory</i> 
 <br />
 <a href="https://arxiv.org/pdf/2012.03618.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Global_Riemannian_Acceleration_in_Hyperbolic_and_Spherical_Spaces.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Global_Riemannian_Acceleration_in_Hyperbolic_and_Spherical_Spaces.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('MartinezRubio2020')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_MartinezRubio2020').textContent, this)" class="noshow flat-button" id="copy_button_MartinezRubio2020">📋 copy</button>
 </p>
 <div id="bib_MartinezRubio2020" class="bibtex noshow">
@@ -981,7 +989,7 @@ D. Martínez-Rubio, V. Kanade, and P. Rebeschini<br />
 <b>NeurIPS 2019</b>, <i>32nd Advances in Neural Information Processing Systems</i> 
 <br />
 <a href="https://arxiv.org/pdf/1810.04468.pdf" target="_blank">[PDF]</a>
-<a href="https://damaru2.github.io/assets/presentations/Decentralized_Cooperative_Stochastic_Bandits.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Decentralized_Cooperative_Stochastic_Bandits.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('MartinezRubio2018decentralized')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_MartinezRubio2018decentralized').textContent, this)" class="noshow flat-button" id="copy_button_MartinezRubio2018decentralized">📋 copy</button>
 <a href="https://github.com/damaru2/decentralized-bandits/" target="_blank">[Code]</a>
 
@@ -1020,7 +1028,7 @@ M. Lezcano-Casado★, and D. Martínez-Rubio★
 <b>ICML 2019</b>, <i>36th International Conference on Machine Learning</i> 
 <br />
 <a href="https://arxiv.org/pdf/1901.08428.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/Cheap_Orthogonal_Constrains_in_NNs.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/Cheap_Orthogonal_Constrains_in_NNs.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('lezcano2019cheap')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_lezcano2019cheap').textContent, this)" class="noshow flat-button" id="copy_button_lezcano2019cheap">📋 copy</button>
 </p>
 <div id="bib_lezcano2019cheap" class="bibtex noshow">
@@ -1087,7 +1095,7 @@ C. Criscitiello★, D. Martínez-Rubio★, and N. Boumal★
 <b>COLT 2023</b>, <i>36th Annual Conference on Learning Theory</i>
 <br />
 <a href="https://proceedings.mlr.press/v195/criscitiello23b/criscitiello23b.pdf" target="_blank">[PDF]</a> 
-<a href="https://damaru2.github.io/assets/presentations/2023_COLT_open_problem.pdf" target="_blank">[Slides]</a> 
+<a href="https://martinez-rubio.com/assets/presentations/2023_COLT_open_problem.pdf" target="_blank">[Slides]</a> 
 <a href="javascript:toggleBibtex('Criscitiello2023')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_Criscitiello2023').textContent, this)" class="noshow flat-button" id="copy_button_Criscitiello2023">📋 copy</button>
 </p>
 <div id="bib_Criscitiello2023" class="bibtex noshow">
@@ -1222,7 +1230,7 @@ University of Oxford, 2017
 <b>Characterization and computation of the Galois group of polynomials of degree 7</b><br />
 Complutense University of Madrid, 2016
 <br />
-<a href="https://damaru2.github.io/assets/TFG.pdf" target="_blank">[PDF]</a>
+<a href="https://martinez-rubio.com/assets/TFG.pdf" target="_blank">[PDF]</a>
 <a href="javascript:toggleBibtex('Martinez-Rubio2016')">[BibTeX]</a><button title="Copy to clipboard" onclick="copyToClipboard(document.getElementById('pre_Martinez-Rubio2016').textContent, this)" class="noshow flat-button" id="copy_button_Martinez-Rubio2016">📋 copy</button>
 </p>
 <div id="bib_Martinez-Rubio2016" class="bibtex noshow">
@@ -1230,7 +1238,7 @@ Complutense University of Madrid, 2016
   title={Characterization and computation of the Galois group of polynomials of degree 7},
   author={Mart{\'i}nez-Rubio, David},
   journal={Complutense University of Madrid, Madrid, B.Sc. Thesis},
-  url={https://damaru2.github.io/assets/TFG.pdf},
+  url={ https://martinez-rubio.com/assets/TFG.pdf },
   year={2016}
   }</pre>
 </div>

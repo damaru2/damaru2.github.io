@@ -15,15 +15,15 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Folding paper guesses your fruit">
 <meta property="og:description" content="A printable fruit-guessing activity for teaching full binary trees and search.">
-<meta property="og:url" content="https://damaru2.github.io/fun/folding-paper-guesses-your-fruit/">
+<meta property="og:url" content="https://martinez-rubio.com/fun/folding-paper-guesses-your-fruit/">
 <meta property="og:site_name" content="David Martínez-Rubio">
 
 
 
 
 
-<link rel="canonical" href="https://damaru2.github.io/fun/folding-paper-guesses-your-fruit/">
-<link href="https://damaru2.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="David Martínez-Rubio Feed">
+<link rel="canonical" href="https://martinez-rubio.com/fun/folding-paper-guesses-your-fruit/">
+<link href="https://martinez-rubio.com/feed.xml" type="application/atom+xml" rel="alternate" title="David Martínez-Rubio Feed">
 
 
 <!-- http://t.co/dKP3o1e -->
@@ -129,12 +129,20 @@ html { scroll-behavior: smooth; }
      "HTML-CSS": { linebreaks: { automatic: true } },
       Macros: {
         link: ["\\href{#1}{\\class{math-with-href}{#2}}", 2],
+        same: ['#2', 2],
+        ignore: ['', 2],
         R: "{ \\mathbb{R} }",
         argmin: "{\\arg\\,\\min}",
+        xk: ["\\link{##def_coupling_variable}{\\color{black}x^{(#1)}}", 1, 'k'], // Default value k. Use with \xk[k-1]
+        yk: ["{y^{(#1)}}", 1, 'k'],
         X: ["\\mathcal{X}"],
+        ykhat: ["{\\hat{y}^{(#1)}}", 1, 'k'],
+        zk: ["{z^{(#1)}}", 1, 'k'],
+        indicator: ["𝟙"], // TODO substitute this for something supported in mathjax
         norm: ["{ \\|#1\\| }", 1],
         innp: ["{\\langle#1\\rangle}", 1],
         innpl: ["{\\left\\langle#1\\right\\rangle}", 1],
+        xast: "{x^\\ast}",
         //defi: "{\\stackrel{\\mathrm{\\scriptscriptstyle def}}{=}}",
         defi: "{\\triangleq}",
         circledron: ["\\stackrel{\\class{circled-content-r}{\\enclose{circle}[mathcolor=black]{1}}}{#1}", 1],
@@ -261,7 +269,7 @@ html { scroll-behavior: smooth; }
   <article>
     <div class="headline-wrap">
       
-        <h1><a href="https://damaru2.github.io/fun/folding-paper-guesses-your-fruit/" rel="bookmark" title="Folding paper guesses your fruit">Folding paper guesses your fruit</a></h1>
+        <h1><a href="https://martinez-rubio.com/fun/folding-paper-guesses-your-fruit/" rel="bookmark" title="Folding paper guesses your fruit">Folding paper guesses your fruit</a></h1>
       
       <div class="post-header-meta" aria-label="Post metadata">
         <time class="post-header-date" datetime="2026-07-18T11:02:00+01:00">July 18, 2026</time>
@@ -417,7 +425,7 @@ html { scroll-behavior: smooth; }
 
 
         </div>
-        <p class="byline"><strong>Folding paper guesses your fruit</strong> was published on <time datetime="2026-07-18T11:02:00+01:00">July 18, 2026</time> by <a href="https://damaru2.github.io" title="About David Martínez-Rubio">David Martínez-Rubio</a>.</p>
+        <p class="byline"><strong>Folding paper guesses your fruit</strong> was published on <time datetime="2026-07-18T11:02:00+01:00">July 18, 2026</time> by <a href="https://martinez-rubio.com" title="About David Martínez-Rubio">David Martínez-Rubio</a>.</p>
       </footer>
     </div><!-- /.article-wrap -->
   

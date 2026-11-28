@@ -15,15 +15,15 @@
 <meta property="og:type" content="article">
 <meta property="og:title" content="Queueing to publish in AI (and CS)">
 <meta property="og:description" content="Welcome to my academic site.">
-<meta property="og:url" content="https://damaru2.github.io/general/queueing_to_publish_in_AI_or_CS/">
+<meta property="og:url" content="https://martinez-rubio.com/general/queueing_to_publish_in_AI_or_CS/">
 <meta property="og:site_name" content="David Martínez-Rubio">
 
 
 
 
 
-<link rel="canonical" href="https://damaru2.github.io/general/queueing_to_publish_in_AI_or_CS/">
-<link href="https://damaru2.github.io/feed.xml" type="application/atom+xml" rel="alternate" title="David Martínez-Rubio Feed">
+<link rel="canonical" href="https://martinez-rubio.com/general/queueing_to_publish_in_AI_or_CS/">
+<link href="https://martinez-rubio.com/feed.xml" type="application/atom+xml" rel="alternate" title="David Martínez-Rubio Feed">
 
 
 <!-- http://t.co/dKP3o1e -->
@@ -129,12 +129,20 @@ html { scroll-behavior: smooth; }
      "HTML-CSS": { linebreaks: { automatic: true } },
       Macros: {
         link: ["\\href{#1}{\\class{math-with-href}{#2}}", 2],
+        same: ['#2', 2],
+        ignore: ['', 2],
         R: "{ \\mathbb{R} }",
         argmin: "{\\arg\\,\\min}",
+        xk: ["\\link{##def_coupling_variable}{\\color{black}x^{(#1)}}", 1, 'k'], // Default value k. Use with \xk[k-1]
+        yk: ["{y^{(#1)}}", 1, 'k'],
         X: ["\\mathcal{X}"],
+        ykhat: ["{\\hat{y}^{(#1)}}", 1, 'k'],
+        zk: ["{z^{(#1)}}", 1, 'k'],
+        indicator: ["𝟙"], // TODO substitute this for something supported in mathjax
         norm: ["{ \\|#1\\| }", 1],
         innp: ["{\\langle#1\\rangle}", 1],
         innpl: ["{\\left\\langle#1\\right\\rangle}", 1],
+        xast: "{x^\\ast}",
         //defi: "{\\stackrel{\\mathrm{\\scriptscriptstyle def}}{=}}",
         defi: "{\\triangleq}",
         circledron: ["\\stackrel{\\class{circled-content-r}{\\enclose{circle}[mathcolor=black]{1}}}{#1}", 1],
@@ -261,7 +269,7 @@ html { scroll-behavior: smooth; }
   <article>
     <div class="headline-wrap">
       
-        <h1><a href="https://damaru2.github.io/general/queueing_to_publish_in_AI_or_CS/" rel="bookmark" title="Queueing to publish in AI (and CS)">Queueing to publish in AI (and CS)</a></h1>
+        <h1><a href="https://martinez-rubio.com/general/queueing_to_publish_in_AI_or_CS/" rel="bookmark" title="Queueing to publish in AI (and CS)">Queueing to publish in AI (and CS)</a></h1>
       
       <div class="post-header-meta" aria-label="Post metadata">
         <time class="post-header-date" datetime="2025-09-02T00:00:00+01:00">September 2, 2025</time>
@@ -269,7 +277,7 @@ html { scroll-behavior: smooth; }
       </div>
     </div><!--/ .headline-wrap -->
     <div class="article-wrap">
-      <p class="byline">Written by <a href="https://damaru2.github.io" title="About David Martínez-Rubio" target="_blank" rel="noopener noreferrer">David Martínez-Rubio</a> in collaboration with <a href="https://www.pokutta.com/" target="_blank" rel="noopener noreferrer">Sebastian Pokutta</a>.</p>
+      <p class="byline">Written by <a href="https://martinez-rubio.com" title="About David Martínez-Rubio" target="_blank" rel="noopener noreferrer">David Martínez-Rubio</a> in collaboration with <a href="https://www.pokutta.com/" target="_blank" rel="noopener noreferrer">Sebastian Pokutta</a>.</p>
 
 <hr />
 
@@ -374,7 +382,7 @@ We are significantly increasing reviewers' and authors' time trying to prevent a
   year = {2025},
   month = {09},
   howpublished = {Blog post},
-  url = {https://damaru2.github.io/general/queueing_to_publish_in_AI_or_CS/},
+  url = { https://martinez-rubio.com/general/queueing_to_publish_in_AI_or_CS/ },
 }
 </pre>
 </div>
@@ -1428,7 +1436,7 @@ We are significantly increasing reviewers' and authors' time trying to prevent a
 
 
         </div>
-        <p class="byline"><strong>Queueing to publish in AI (and CS)</strong> was published on <time datetime="2025-09-02T00:00:00+01:00">September 02, 2025</time> by <a href="https://damaru2.github.io" title="About David Martínez-Rubio">David Martínez-Rubio</a>.</p>
+        <p class="byline"><strong>Queueing to publish in AI (and CS)</strong> was published on <time datetime="2025-09-02T00:00:00+01:00">September 02, 2025</time> by <a href="https://martinez-rubio.com" title="About David Martínez-Rubio">David Martínez-Rubio</a>.</p>
       </footer>
     </div><!-- /.article-wrap -->
   
